@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <meta name="theme-color" content="#101114">
+  <title>UZCOIN</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+  <main class="app">
+    <header><div class="brand"><span class="brand-icon">U</span><span>UZCOIN</span></div><span class="live">● LIVE</span></header>
+    <section class="balance-card">
+      <div class="eyebrow">SIZNING BALANSINGIZ</div>
+      <div class="balance" id="coins">0</div>
+      <div class="coin-label">UZC</div>
+      <button id="coin" class="coin-button" aria-label="Coin bosish"><span>U</span></button>
+      <p class="hint">Coin yig‘ish uchun tangani bosing</p>
+      <div class="energy-head"><span>⚡ ENERGY</span><b id="energyText">1000 / 1000</b></div>
+      <div class="bar"><div id="energyBar"></div></div>
+    </section>
+    <section class="stats">
+      <div class="stat"><span>Jami bosishlar</span><b id="taps">0</b></div>
+      <div class="stat"><span>Har bosishda</span><b>+1 UZC</b></div>
+    </section>
+    <button class="daily" id="daily">🎁 Kunlik bonusni olish <b>+1000 UZC</b></button>
+    <footer><span class="active">🪙<small>O‘yin</small></span><span>🚀<small>Boost</small></span><span>📋<small>Vazifalar</small></span><span>👥<small>Do‘stlar</small></span></footer>
+    <div id="message" class="message"></div>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>
